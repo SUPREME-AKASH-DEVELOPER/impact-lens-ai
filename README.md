@@ -1,149 +1,117 @@
 # 🚀 ImpactLens AI
 
-**Personalized News & Policy Impact Intelligence for India**
+### Personalized News & Policy Impact Intelligence for India
 
-*Transforming news into actionable insights tailored to YOU.*
+> News should not just inform — it should guide.
 
 ---
 
 ## 📌 Overview
 
-**ImpactLens AI** is a GenAI-powered web platform that analyzes news articles, government policies, and economic updates to explain what they actually mean for different users.
+ImpactLens AI is a **GenAI-powered web application** that analyzes news articles and explains **what they actually mean for you** based on your role.
 
-Unlike traditional news platforms that only summarize events, ImpactLens AI provides:
+Instead of just summarizing news, it provides:
 
-- ✅ Personalized insights
-- ✅ Role-based impact analysis
-- ✅ Clear action steps
+* ✔ Personalized insights
+* ✔ Real-world impact
+* ✔ Actionable recommendations
 
 ---
 
-## 🎯 Problem Statement
+## ❗ Problem
 
-Millions of Indians consume news daily, but most platforms only answer:
-👉 *"What happened?"*
+Most news platforms only answer:
+👉 *“What happened?”*
 
-They fail to answer:
-👉 *"What does this mean for me?"*
+But users really need:
+👉 *“What should I do about it?”*
 
 This leads to:
 
-- ❌ Poor financial and professional decisions
-- ❌ Confusion due to complex jargon
-- ❌ Lack of actionable guidance
+* Confusion due to complex policies
+* Poor decision-making
+* Lack of clarity
 
 ---
 
 ## 💡 Solution
 
-**ImpactLens AI** bridges this gap using Generative AI to deliver:
+ImpactLens AI bridges this gap by:
 
-- ✔ Simple summaries
-- ✔ Personalized impact insights
-- ✔ Risk & opportunity analysis
-- ✔ Actionable next steps
+* Simplifying complex news
+* Personalizing insights for different users
+* Providing clear next steps
 
 ---
 
 ## 👥 User Roles
 
-The platform provides tailored insights for:
-
-| Role | Icon |
-|------|------|
-| Students | 🎓 |
-| Salaried Employees | 💼 |
-| MSME Owners | 🏢 |
-| Startup Founders | 🚀 |
-| Investors | 📈 |
+* 🎓 Student
+* 💼 Salaried Employee
+* 🏢 MSME Owner
+* 🚀 Startup Founder
+* 📈 Investor
 
 ---
 
 ## ⚙️ How It Works
 
-1. **Select Profile** — Choose your role
-2. **Input News** — Paste article link or text
-3. **AI Analysis** — The system processes and understands the content
-4. **Impact Generation** — Generates structured, role-based insights
-5. **Dashboard Output** — Displays results in a clean UI
+1. Select your role
+2. Paste a news article or text
+3. AI analyzes the content
+4. Get structured insights instantly
 
 ---
 
-## 🧠 AI Capabilities
+## 🧠 Output Includes
 
-- Contextual understanding of policies
-- Role-based reasoning
-- Multi-step impact analysis
-- Simplification of complex jargon
-- Actionable intelligence generation
-
----
-
-## 🧾 Output Structure
-
-For every news article, the system generates:
-
-| Section | Description |
-|---------|-------------|
-| **Summary** | Easy-to-understand explanation |
-| **Personalized Impact** | Based on user role |
-| **Time Horizon** | Short-term vs long-term |
-| **Risk & Opportunities** | Potential upsides and downsides |
-| **Actionable Next Steps** | What you should do next |
+* 📝 Simple Summary
+* 👤 Personalized Impact
+* ⏳ Short-term vs Long-term Effects
+* ⚠️ Risks & Opportunities
+* ✅ Actionable Next Steps
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
-|-------|-----------|
-| **Frontend** | React.js, Tailwind CSS |
-| **Backend** | Node.js, Express.js |
-| **AI Integration** | OpenAI GPT API |
+* **Frontend:** React.js + Tailwind CSS
+* **Backend:** Node.js + Express
+* **AI:** OpenAI GPT API
 
 ---
 
-## 🌐 Features
+## 🚀 Features
 
-- 🔍 News input via URL or text
-- 🧑‍💼 Role-based personalization
-- 📊 Structured insights dashboard
-- ⚡ Fast AI-powered analysis
-- 📱 Fully responsive UI
-
----
-
-## 🚀 Future Enhancements
-
-- 🔄 Real-time news integration (ET, RBI, PIB)
-- 🌍 Multi-language support (Hindi, Tamil, Bengali)
-- 🎙 Voice-based interaction
-- 📱 Mobile apps (iOS & Android)
-- 💾 User accounts & saved insights
+* Role-based personalization
+* Clean dashboard UI
+* Fast AI-powered analysis
+* Mobile responsive design
 
 ---
 
-## 📈 Impact
+## 🔮 Future Scope
 
-- 📊 **3x** better decision-making
-- 📚 **85%** improved understanding of policies
-- ⏱ Faster insights than reading full articles
+* Live news integration
+* Multi-language support
+* Voice assistant
+* Mobile app
 
 ---
 
-## 🧪 Installation & Setup
+## 🧪 Setup Instructions
 
-```bash
+```bash id="setup123"
 # Clone the repository
-git clone https://github.com/your-username/impactlens-ai.git
+git clone https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai.git
 
-# Navigate to project folder
+# Go to project folder
 cd impactlens-ai
 
 # Install dependencies
 npm install
 
-# Start development server
+# Start the app
 npm run dev
 ```
 
@@ -153,45 +121,39 @@ npm run dev
 
 Create a `.env` file:
 
-```
+```id="env123"
 OPENAI_API_KEY=your_api_key_here
 ```
 
 ---
 
-## 📸 Demo
+## 🎥 Demo
 
-*Add screenshots or demo link here*
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-Feel free to fork the repo and submit a PR.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
+> Add your demo video link here
 
 ---
 
 ## 👨‍💻 Team
 
-**Team Debugging Hearts**
+**Debugging Hearts**
 
-- **Akash** (Team Leader)
-- **Ayush Bansal**
-
----
-
-## ❤️ Acknowledgements
-
-- OpenAI for AI capabilities
-- ET Gen AI Hackathon 2026
+* Akash (Team Leader)
+* Ayush Bansal
 
 ---
 
-> ⭐ *"News should not just inform — it should guide."*
+## ⭐ Why This Project
+
+ImpactLens AI transforms news into **decision-making intelligence**, helping users:
+
+* Understand faster
+* Decide better
+* Act smarter
+
+---
+
+## 📄 License
+
+MIT License
+
+---
