@@ -1,159 +1,34 @@
-# 🚀 ImpactLens AI
+# ImpactLens
 
-### Personalized News & Policy Impact Intelligence for India
+News tells you what happened. ImpactLens tells you what it means for you.
 
-> News should not just inform — it should guide.
+Paste an Indian policy or business story, pick who you are (student, salaried, small business owner, founder or investor), and get the same story read from your side: a plain summary, the effect on you, what changes soon and later, risks, opportunities and next steps.
 
----
+**Live:** https://impact-lens-ai.vercel.app
 
-## 📌 Overview
+## How it works
 
-ImpactLens AI is a **GenAI-powered web application** that analyzes news articles and explains **what they actually mean for you** based on your role.
+1. The page sends your text and chosen reader to a Supabase Edge Function, [`analyze-news`](supabase/functions/analyze-news/index.ts).
+2. The function asks Gemini, through the Lovable AI gateway, for a fixed JSON structure.
+3. The page lays that structure out. Reading the same text as the same person again uses the copy already in memory.
 
-Instead of just summarizing news, it provides:
+The opening lens is a hand-written example, so it costs no AI calls. ImpactLens can't open links, so paste the article's text.
 
-* ✔ Personalized insights
-* ✔ Real-world impact
-* ✔ Actionable recommendations
+## Built with
 
----
+React, TypeScript, Vite, Tailwind CSS, Supabase Edge Functions and Gemini.
 
-## ❗ Problem
+## Run it
 
-Most news platforms only answer:
-👉 *“What happened?”*
-
-But users really need:
-👉 *“What should I do about it?”*
-
-This leads to:
-
-* Confusion due to complex policies
-* Poor decision-making
-* Lack of clarity
-
----
-
-## 💡 Solution
-
-ImpactLens AI bridges this gap by:
-
-* Simplifying complex news
-* Personalizing insights for different users
-* Providing clear next steps
-
----
-
-## 👥 User Roles
-
-* 🎓 Student
-* 💼 Salaried Employee
-* 🏢 MSME Owner
-* 🚀 Startup Founder
-* 📈 Investor
-
----
-
-## ⚙️ How It Works
-
-1. Select your role
-2. Paste a news article or text
-3. AI analyzes the content
-4. Get structured insights instantly
-
----
-
-## 🧠 Output Includes
-
-* 📝 Simple Summary
-* 👤 Personalized Impact
-* ⏳ Short-term vs Long-term Effects
-* ⚠️ Risks & Opportunities
-* ✅ Actionable Next Steps
-
----
-
-## 🛠️ Tech Stack
-
-* **Frontend:** React.js + Tailwind CSS
-* **Backend:** Node.js + Express
-* **AI:** OpenAI GPT API
-
----
-
-## 🚀 Features
-
-* Role-based personalization
-* Clean dashboard UI
-* Fast AI-powered analysis
-* Mobile responsive design
-
----
-
-## 🔮 Future Scope
-
-* Live news integration
-* Multi-language support
-* Voice assistant
-* Mobile app
-
----
-
-## 🧪 Setup Instructions
-
-```bash id="setup123"
-# Clone the repository
+```bash
 git clone https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai.git
-
-# Go to project folder
-cd impactlens-ai
-
-# Install dependencies
+cd impact-lens-ai
 npm install
-
-# Start the app
 npm run dev
 ```
 
----
+`.env` needs `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. The Edge Function needs `LOVABLE_API_KEY` set as a Supabase secret; never put it in `.env` with a `VITE_` prefix.
 
-## 🔑 Environment Variables
+## Team
 
-Create a `.env` file:
-
-```id="env123"
-OPENAI_API_KEY=your_api_key_here
-```
-
----
-
-## 🎥 Demo
-
-> Add your demo video link here
-
----
-
-## 👨‍💻 Team
-
-**Debugging Hearts**
-
-* Akash (Team Leader)
-* Ayush Bansal
-
----
-
-## ⭐ Why This Project
-
-ImpactLens AI transforms news into **decision-making intelligence**, helping users:
-
-* Understand faster
-* Decide better
-* Act smarter
-
----
-
-## 📄 License
-
-MIT License
-
----
+Debugging Hearts: Akash Lakhwan (lead) and Ayush Bansal.

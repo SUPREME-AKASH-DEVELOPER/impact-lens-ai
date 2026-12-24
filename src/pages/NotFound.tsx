@@ -1,24 +1,12 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { Link } from "react-router-dom";
 
-const NotFound = () => {
-  const location = useLocation();
-
-  useEffect(() => {
-    console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-  }, [location.pathname]);
-
-  return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
-          Return to Home
-        </a>
-      </div>
+const NotFound = () => (
+  <main data-role="salaried" className="grid min-h-screen place-items-center p-6 text-center">
+    <div className="glass relative grid aspect-square w-full max-w-md place-content-center gap-5 rounded-full p-12 text-white">
+      <h1 className="text-3xl font-extrabold leading-tight">Nothing in focus here</h1>
+      <Link to="/" className="font-bold underline underline-offset-4">Back to ImpactLens</Link>
     </div>
-  );
-};
+  </main>
+);
 
 export default NotFound;

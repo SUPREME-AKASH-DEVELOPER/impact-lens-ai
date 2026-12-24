@@ -1,0 +1,12 @@
+# ImpactLens
+
+> Paste Indian policy or business news and read it as a student, salaried employee, small business owner, startup founder or investor.
+
+- Each reading has a plain summary, the effect on you, short and long term changes, risks, opportunities and next steps.
+- Readings are written by Gemini from the pasted text and can be wrong. Check the original source before acting.
+- It cannot open links. Paste the article's text.
+
+## Links
+
+- [Open ImpactLens](https://impact-lens-ai.vercel.app/)
+- [Source code](https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai)
