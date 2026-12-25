@@ -81,7 +81,7 @@ export function Lens({ role }: { role: UserRole }) {
             onClick={() => aimAt(i)}
             aria-label={`${s.news} For ${roleOf(role).as}: ${s.means[role]}`}
             className={`block max-w-[24ch] text-left font-news text-[1.9rem] leading-[1.12] tracking-[-0.015em] transition-colors duration-500 md:max-w-[27ch] md:cursor-none md:text-[clamp(2.4rem,4.4vw,4rem)] ${
-              i === active ? "text-ink" : "text-ink/65"
+              i === active ? "text-ink" : "text-ink/70"
             }`}
           >
             {s.news}
@@ -96,7 +96,7 @@ export function Lens({ role }: { role: UserRole }) {
           e.currentTarget.releasePointerCapture?.(e.pointerId);
           setHeld(true);
         }}
-        className="glass absolute left-0 top-0 grid h-52 w-52 touch-none place-items-center rounded-full text-center text-white will-change-transform md:h-[22rem] md:w-[22rem]"
+        className="glass handled absolute left-0 top-0 grid h-52 w-52 touch-none place-items-center rounded-full text-center text-white will-change-transform md:h-[22rem] md:w-[22rem]"
       >
         <p key={`${active}-${role}`} className="lens-text px-7 text-[1.05rem] font-bold leading-snug md:px-12 md:text-[1.7rem] md:leading-[1.2]">
           {example[active].means[role]}

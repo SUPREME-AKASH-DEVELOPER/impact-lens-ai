@@ -3,6 +3,9 @@ import { Check, Copy } from "lucide-react";
 import { roleOf, type UserRole } from "@/data/roles";
 
 export interface AnalysisResult {
+  /** Set only by the built-in reader. */
+  topics?: string[];
+  alsoImpact?: string;
   summary: string;
   personalizedImpact: string;
   shortTermEffects: string;
@@ -38,12 +41,14 @@ export function Reading({ result, role }: { result: AnalysisResult; role: UserRo
   };
 
   return (
-    <article className="overflow-hidden rounded-[2rem] bg-sheet md:rounded-[3rem]">
-      <div className="tint relative overflow-hidden bg-filter px-6 py-12 text-white md:px-14 md:py-20">
+    <div className="lift">
+    <article className="cutting paper p-beige" style={{ backgroundSize: "cover, 100% 100%" }}>
+      <div className="paper p-filter relative overflow-hidden px-6 py-12 text-white md:px-14 md:py-20">
         <div aria-hidden="true" className="absolute -right-24 -top-40 h-[30rem] w-[30rem] rounded-full border-[3px] border-white/25" />
         <div aria-hidden="true" className="absolute -right-10 -top-24 h-[24rem] w-[24rem] rounded-full bg-white/10" />
         <h3 className="relative text-lg font-semibold">What it means for you as {roleOf(role).as}</h3>
         <p className="relative mt-4 max-w-[34ch] text-2xl font-bold leading-snug md:text-4xl md:leading-[1.2]">{result.personalizedImpact}</p>
+        {result.alsoImpact && <p className="relative mt-6 max-w-[52ch] text-lg leading-relaxed md:text-xl">Also in this story, {result.topics?.[1]}: {result.alsoImpact}</p>}
       </div>
 
       <div className="space-y-14 px-6 py-12 md:space-y-20 md:px-14 md:py-16">
@@ -90,7 +95,7 @@ export function Reading({ result, role }: { result: AnalysisResult; role: UserRo
           <ul className="mt-5 space-y-2">
             {result.actionableSteps?.map((step, i) => (
               <li key={step}>
-                <label className="flex cursor-pointer gap-4 rounded-2xl bg-paper p-4 has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-filter md:p-5">
+                <label className="flex cursor-pointer gap-4 rounded-[3px] bg-sheet/70 p-4 shadow-[0_1px_2px_hsl(var(--ink)/0.25)] has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-filter md:p-5">
                   <input
                     type="checkbox"
                     className="peer sr-only"
@@ -108,13 +113,18 @@ export function Reading({ result, role }: { result: AnalysisResult; role: UserRo
         </section>
 
         <div className="flex flex-wrap items-center justify-between gap-5 border-t border-rule pt-8">
-          <p className="max-w-[52ch] text-soft">Written by AI from the text you pasted. It can be wrong, so check the original before you act on it.</p>
-          <button type="button" onClick={copy} className="flex min-h-11 items-center gap-2 rounded-full border-2 border-ink px-5 font-bold hover:bg-ink hover:text-sheet">
+          <p className="max-w-[60ch] text-soft">
+            {result.topics
+              ? `Put together in your browser from notes on ${result.topics.join(" and ")}, not by AI. The summary is quoted from your text. Check the original before you act on it.`
+              : "Written by AI from the text you pasted. It can be wrong, so check the original before you act on it."}
+          </p>
+          <button type="button" onClick={copy} className="flex min-h-11 items-center gap-2 rounded-full border-2 border-ink px-5 font-bold transition-colors hover:bg-ink hover:text-sheet">
             <Copy className="h-4 w-4" aria-hidden="true" />
             <span aria-live="polite">{copied === "yes" ? "Copied" : copied === "no" ? "Couldn't copy" : "Copy this reading"}</span>
           </button>
         </div>
       </div>
     </article>
+    </div>
   );
 }

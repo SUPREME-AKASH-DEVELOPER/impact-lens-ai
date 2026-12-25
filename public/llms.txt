@@ -3,8 +3,8 @@
 > Paste Indian policy or business news and read it as a student, salaried employee, small business owner, startup founder or investor.
 
 - Each reading has a plain summary, the effect on you, short and long term changes, risks, opportunities and next steps.
-- Readings are written by Gemini from the pasted text and can be wrong. Check the original source before acting.
-- It cannot open links. Paste the article's text.
+- Readings come from hand-written notes on ten topics: income tax, GST, labour law, loans, prices, exams, small business, startups, markets and insurance. The summary quotes the pasted text. Check the original source before acting.
+- It runs in the browser and uploads nothing. It cannot open links, so paste the article's text.
 
 ## Links
 

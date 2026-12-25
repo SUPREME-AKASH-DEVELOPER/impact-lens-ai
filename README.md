@@ -8,15 +8,17 @@ Paste an Indian policy or business story, pick who you are (student, salaried, s
 
 ## How it works
 
-1. The page sends your text and chosen reader to a Supabase Edge Function, [`analyze-news`](supabase/functions/analyze-news/index.ts).
-2. The function asks Gemini, through the Lovable AI gateway, for a fixed JSON structure.
-3. The page lays that structure out. Reading the same text as the same person again uses the copy already in memory.
+1. You paste text and pick a reader. Nothing is uploaded.
+2. The built-in reader, [`quickReading.ts`](src/lib/quickReading.ts), looks for ten topics it knows: income tax, GST, labour law, loans, prices, exams, small business, startups, markets and insurance.
+3. It answers with notes written by hand for that topic and that reader, and quotes the summary from your own text. If it finds no topic it knows, it says so.
 
-The opening lens is a hand-written example, so it costs no AI calls. ImpactLens can't open links, so paste the article's text.
+There is also an AI reader, a Supabase Edge Function in [`analyze-news`](supabase/functions/analyze-news/index.ts) that asks Gemini for the same structure. It is switched off on the live site. To use it, set up your own Supabase project and put `VITE_AI_READER=on` in `.env`; the built-in reader stays as the fallback.
+
+ImpactLens can't open links, so paste the article's text.
 
 ## Built with
 
-React, TypeScript, Vite, Tailwind CSS, Supabase Edge Functions and Gemini.
+React, TypeScript, Vite and Tailwind CSS. The paper is one crumpled texture blended into each colour (`src/index.css`), and the newspaper unfolds with CSS 3D.
 
 ## Run it
 
@@ -25,9 +27,10 @@ git clone https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai.git
 cd impact-lens-ai
 npm install
 npm run dev
+npm test
 ```
 
-`.env` needs `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. The Edge Function needs `LOVABLE_API_KEY` set as a Supabase secret; never put it in `.env` with a `VITE_` prefix.
+Only the AI reader needs keys: `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env`. The Edge Function needs `LOVABLE_API_KEY` set as a Supabase secret; never put it in `.env` with a `VITE_` prefix.
 
 ## Team
 
